@@ -1,0 +1,3 @@
+An AI-powered neonatal support tool that uses machine learning, computer vision, and audio analysis to detect early signs of birth asphyxia within the Golden Minute (first 60 seconds of life).
+Built with Streamlit, OpenCV, and scikit-learn, NeoBreath analyzes skin color (blue/yellow/pale) using image-based AI and cry patterns using ML-driven audio features, then combines them into an explainable risk-assessment engine.
+Designed to assist birth attendants and families in low-income and resource-limited regions, NeoBreath enables early detection and intervention even without advanced medical equipment — bringing accessible, life-saving AI to where it’s needed most.
